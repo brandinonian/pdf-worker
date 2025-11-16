@@ -1,0 +1,9 @@
+target/
+config/
+Dockerfile
+docker-compose.yml
+.git/
+.gitignore
+README.md
+*.md
+.env
